@@ -1,0 +1,24 @@
+{
+    "course":[
+        {
+            "name":"Piano", 
+            "content":"Learn piano for live performance and composing" ,
+            "image":"http://localhost:3000/assets/keys.png"
+        },
+        {
+            "name":"Guitar", 
+            "content":"Learn guitar for live performance and composing" ,
+            "image":"http://localhost:3000/assets/img-2.png"
+        },
+        {
+           "name":"Violin", 
+           "content":"Learn violin for live performance and composing", 
+           "image":"http://localhost:3000/assets/instrument.png"
+        },
+        {
+            "name":"SpaceX",
+            "content":"Learn and explore space with us",
+            "image":"http://localhost:3000/assets/spaceWallpaper.png"
+        }
+    ]
+}
